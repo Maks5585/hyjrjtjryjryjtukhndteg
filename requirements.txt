@@ -1,0 +1,8 @@
+pyaudio==0.2.14
+sounddevice==0.4.7
+SpeechRecognition==3.10.4
+g4f>=0.3.5
+keyboard==0.13.5
+pywin32==306
+Pillow==10.1.0
+numpy==1.24.3
